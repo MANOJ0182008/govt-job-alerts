@@ -1,0 +1,40 @@
+{
+  "age": 19,
+  "gender": "male",
+  "nationality": "Indian",
+  "location": "Meerut, Uttar Pradesh, India",
+  "completed_education": [
+    "10th",
+    "12th"
+  ],
+  "currently_studying": "BCA",
+  "current_semester": 1,
+  "can_relocate_with_visa": true,
+  "has_foreign_work_permit": false,
+  "preferred_regions": [
+    {
+      "name": "Uttar Pradesh",
+      "priority": 1
+    },
+    {
+      "name": "Uttarakhand",
+      "priority": 2
+    },
+    {
+      "name": "India-wide / Central Government",
+      "priority": 3
+    },
+    {
+      "name": "International",
+      "priority": 4
+    }
+  ],
+  "job_types": [
+    "government",
+    "public_sector",
+    "internship",
+    "entry_level",
+    "trainee"
+  ],
+  "notes": "Age is a starting value only. Update it to the applicant's exact age. Eligibility must be checked against each official notification."
+}

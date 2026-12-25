@@ -1,0 +1,74 @@
+[
+  {
+    "name": "UPPSC",
+    "region": "Uttar Pradesh",
+    "url": "https://uppsc.up.nic.in/",
+    "kind": "official"
+  },
+  {
+    "name": "UPSSSC",
+    "region": "Uttar Pradesh",
+    "url": "https://upsssc.gov.in/",
+    "kind": "official"
+  },
+  {
+    "name": "UP Police Recruitment",
+    "region": "Uttar Pradesh",
+    "url": "https://uppbpb.gov.in/",
+    "kind": "official"
+  },
+  {
+    "name": "UKPSC",
+    "region": "Uttarakhand",
+    "url": "https://psc.uk.gov.in/",
+    "kind": "official"
+  },
+  {
+    "name": "UKSSSC",
+    "region": "Uttarakhand",
+    "url": "https://sssc.uk.gov.in/",
+    "kind": "official"
+  },
+  {
+    "name": "SSC",
+    "region": "India-wide",
+    "url": "https://ssc.gov.in/",
+    "kind": "official"
+  },
+  {
+    "name": "UPSC",
+    "region": "India-wide",
+    "url": "https://upsc.gov.in/",
+    "kind": "official"
+  },
+  {
+    "name": "Railway Recruitment Boards",
+    "region": "India-wide",
+    "url": "https://indianrailways.gov.in/",
+    "kind": "official"
+  },
+  {
+    "name": "India Post",
+    "region": "India-wide",
+    "url": "https://www.indiapost.gov.in/",
+    "kind": "official"
+  },
+  {
+    "name": "UN Careers",
+    "region": "International",
+    "url": "https://careers.un.org/",
+    "kind": "international_official"
+  },
+  {
+    "name": "EU Careers (EPSO)",
+    "region": "International",
+    "url": "https://eu-careers.europa.eu/",
+    "kind": "international_official"
+  },
+  {
+    "name": "Japan JET Programme",
+    "region": "International",
+    "url": "https://jetprogramme.org/",
+    "kind": "international_official"
+  }
+]
