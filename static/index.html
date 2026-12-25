@@ -1,0 +1,32 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Alert Dashboard</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:850px;margin:32px auto;padding:0 16px;color:#17202a}
+.card{border:1px solid #ddd;border-radius:12px;padding:16px;margin:14px 0}
+small{color:#555}
+</style>
+</head>
+<body>
+<h1>Government & International Job Alert</h1>
+<p>This is your local job-alert dashboard.</p>
+<div class="card"><h2>Your profile</h2><pre id="profile">Loading...</pre></div>
+<div class="card"><h2>Monitored sources</h2><ul id="sources">Loading...</ul></div>
+<p><small>Always verify eligibility using the official notification.</small></p>
+<script>
+Promise.all([
+fetch('/api/profile').then(r=>r.json()),
+fetch('/api/sources').then(r=>r.json())
+]).then(([p,s])=>{
+document.getElementById('profile').textContent=JSON.stringify(p,null,2);
+document.getElementById('sources').innerHTML=s.map(x=>
+`<li><a href="${x.url}" target="_blank">${x.name}</a> — ${x.region}</li>`
+).join('');
+});
+</script>
+</body>
+</html>
